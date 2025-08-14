@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VEDA | Готовим нечто особенное</title>
+    <style>
+        /* Жесткий минимализм в стиле Apple */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', sans-serif;
+            background-color: #000;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            font-weight: 300;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        /* Навигация */
+        nav {
+            display: flex;
+            justify-content: center;
+            margin: 40px 0 60px 0;
+        }
+        
+        .nav-link {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 1rem;
+            opacity: 0.7;
+            transition: opacity 0.3s;
+            position: relative;
+            padding-bottom: 5px;
+        }
+        
+        .nav-link:hover, .nav-link.active {
+            opacity: 1;
+        }
+        
+        .nav-link.active:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background: #fff;
+        }
+        
+        /* Контент */
+        .content-section {
+            display: none;
+            flex: 1;
+            flex-direction: column;
+            justify-content: center;
+            padding-bottom: 60px;
+        }
+        
+        .content-section.active {
+            display: flex;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 600;
+            letter-spacing: -0.05em;
+            margin: 0 0 10px 0;
+            text-align: center;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.8;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+        
+        p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+            text-align: center;
+        }
+        
+        .divider {
+            height: 1px;
+            background: rgba(255,255,255,0.1);
+            width: 100px;
+            margin: 40px auto;
+        }
+        
+        /* Форма контактов */
+        .contact-form {
+            max-width: 400px;
+            margin: 0 auto;
+            width: 100%;
+        }
+        
+        input, textarea {
+            width: 100%;
+            background: transparent;
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 12px 15px;
+            margin-bottom: 20px;
+            color: #fff;
+            font-family: inherit;
+            font-size: 1rem;
+            border-radius: 0;
+            -webkit-appearance: none;
+        }
+        
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        button {
+            background: transparent;
+            color: #fff;
+            border: 1px solid rgba(255,255,255,0.3);
+            padding: 12px 30px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        button:hover {
+            border-color: #fff;
+        }
+        
+        footer {
+            text-align: center;
+            font-size: 0.9rem;
+            opacity: 0.6;
+            margin-top: auto;
+            padding: 40px 0;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            .tagline {
+                font-size: 1rem;
+            }
+            
+            p {
+                font-size: 1rem;
+            }
+            
+            .nav-link {
+                margin: 0 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <a href="#" class="nav-link active" data-section="home">Главная</a>
+            <a href="#" class="nav-link" data-section="about">О нас</a>
+            <a href="#" class="nav-link" data-section="contact">Связаться</a>
+        </nav>
+        
+        <!-- Главная страница -->
+        <section id="home" class="content-section active">
+            <h1>VEDA</h1>
+            <div class="tagline">Готовим нечто особенное</div>
+            
+            <p>Мы — команда VEDA. В тишине наших лабораторий рождается продукт, который изменит ваш взгляд на мобильные технологии.</p>
+            
+            <p>Каждая деталь, каждый пиксель, каждая строка кода проходит тщательную проверку. Мы не выпустим приложение, пока оно не будет соответствовать нашим строгим стандартам совершенства.</p>
+            
+            <div class="divider"></div>
+            
+            <p>Следите за обновлениями. Скоро всё изменится.</p>
+        </section>
+        
+        <!-- О нас -->
+        <section id="about" class="content-section">
+            <h1>О VEDA</h1>
+            
+            <p>VEDA — это коллектив инженеров, дизайнеров и мыслителей, объединённых стремлением создавать цифровые продукты, которые имеют значение.</p>
+            
+            <p>Наш подход сочетает в себе техническое совершенство, продуманный дизайн и философское осмысление технологий.</p>
+            
+            <div class="divider"></div>
+            
+            <p>Мы верим, что технологии должны служить человеку, а не наоборот. Каждое наше решение — это шаг к более осмысленному цифровому будущему.</p>
+        </section>
+        
+        <!-- Контакты -->
+        <section id="contact" class="content-section">
+            <h1>Свяжитесь с нами</h1>
+            
+            <p>Если вы хотите узнать больше о нашей работе или сотрудничать с нами, оставьте сообщение.</p>
+            
+            <div class="contact-form">
+                <input type="text" placeholder="Ваше имя">
+                <input type="email" placeholder="Email">
+                <textarea placeholder="Ваше сообщение"></textarea>
+                <button type="submit">Отправить</button>
+            </div>
+        </section>
+        
+        <footer>
+            © 2023 VEDA. Все права сохранены.
+        </footer>
+    </div>
+
+    <script>
+        // Переключение между вкладками
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Удаляем active у всех ссылок и секций
+                document.querySelectorAll('.nav-link').forEach(el => el.classList.remove('active'));
+                document.querySelectorAll('.content-section').forEach(el => el.classList.remove('active'));
+                
+                // Добавляем active к текущей ссылке
+                this.classList.add('active');
+                
+                // Показываем соответствующую секцию
+                const sectionId = this.getAttribute('data-section');
+                document.getElementById(sectionId).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
